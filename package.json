@@ -1,0 +1,1 @@
+{"scripts":{"dev":"node scripts/generate-evidence.js && vite --host 0.0.0.0","build":"node scripts/generate-evidence.js && vite build","preview":"vite preview"},"dependencies":{"@vitejs/plugin-react":"latest","vite":"latest","react":"latest","react-dom":"latest","lucide-react":"latest"},"devDependencies":{}}
